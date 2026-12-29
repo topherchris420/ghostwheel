@@ -4,7 +4,7 @@
 
 <h1 align="center">GHOSTWHEEL <sub>GW-01</sub></h1>
 
-<p align="center"><strong>THE COMMAND IS SIMPLE. THE DECISION ISN'T.</strong></p>
+<p align="center"><strong>The command is simple. The decision isn't.</strong></p>
 
 <p align="center">
   An interactive automotive cybersecurity laboratory where you can drive a fictional electric vehicle,
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ghostwheel-one.vercel.app"><strong>LAUNCH GHOSTWHEEL ↗</strong></a>
+  <a href="https://ghostwheel-one.vercel.app"><strong>Launch GHOSTWHEEL ↗</strong></a>
   &nbsp;·&nbsp;
   <a href="https://ghostwheel-one.vercel.app/ghostwheel-fourier-epicycles.html">Fourier animation</a>
   &nbsp;·&nbsp;
@@ -32,15 +32,19 @@
 > [!IMPORTANT]
 > **This is not a real-vehicle controller.** The web and desktop apps cannot steer, accelerate, or brake physical vehicles. A separate, optional ROS 2 package supports **autoware actuation** or **passive, authorized vehicle observation**. Its PACMod3 observer does not issue drive-by-wire commands or perform a physical emergency stop.
 
+<div align="center">
+
+<a href="https://ghostwheel-one.vercel.app/ghostwheel-fourier-epicycles.html"><img src="docs/marketing/ghostwheel-fourier-epicycles.svg" alt="Animated Fourier epicycles reconstructing fictional ASTER, beside a simulation-only pipeline for accepted and replayed steering commands, gateway decisions, virtual safe state, and recorded evidence." width="940"></a>
+
+<sub>Fictional ASTER · cinematic Fourier illustration and a simulated command-security pipeline.</sub>
+
+</div>
+
 ## The car, drawn by mathematics
 
 **Forty-two rotating vectors. One virtual electric vehicle. One security decision.**
 
 Fourier epicycles reconstruct the fictional **ASTER** silhouette from a sampled vehicle contour. Then the story shifts from mathematics to GHOSTWHEEL's command security pipeline: a fresh, authorized steering request can reach a simulated actuator, while a replayed sequence is rejected, requests a **virtual safe state**, and leaves a forensic event.
-
-<a href="https://ghostwheel-one.vercel.app/ghostwheel-fourier-epicycles.html">
-  <img src="docs/marketing/ghostwheel-fourier-epicycles.svg" alt="Animated Fourier epicycles reconstructing fictional ASTER, beside a simulation-only pipeline for accepted and replayed steering commands, gateway decisions, virtual safe state, and recorded evidence." width="100%">
-</a>
 
 <p align="center">
   <a href="https://ghostwheel-one.vercel.app/ghostwheel-fourier-epicycles.html"><strong>PLAY THE INTERACTIVE FOURIER EXPERIENCE ↗</strong></a>
@@ -56,9 +60,11 @@ Use the interactive campaign to **play, pause, scrub, compare accepted and rejec
 
 **What happens when a simulated car refuses to obey?** Try the interactive GHOSTWHEEL decision lab. Choose a command scenario, watch the authorization gateway reach a verdict, and follow its modeled vehicle response into the evidence trail.
 
+<p align="center">
 <a href="https://ghostwheel-one.vercel.app/ghostwheel-decision-lab.html">
-  <img src="docs/marketing/ghostwheel-decision-diagram.svg" alt="Interactive GHOSTWHEEL command path preview: a replayed steering command is rejected by the authorization gateway, resulting in a virtual safe state and recorded evidence. Click to explore five scenarios." width="100%">
+  <img src="docs/marketing/ghostwheel-decision-diagram.svg" alt="Interactive GHOSTWHEEL command path preview: a replayed steering command is rejected by the authorization gateway, resulting in a virtual safe state and recorded evidence. Click to explore five scenarios." width="880">
 </a>
+</p>
 
 <p align="center">
   <a href="https://ghostwheel-one.vercel.app/ghostwheel-decision-lab.html"><strong>EXPLORE THE INTERACTIVE DIAGRAM ↗</strong></a>
